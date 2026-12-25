@@ -59,7 +59,8 @@ if st.button("✨ Generate Study Material", type="primary", use_container_width=
                     prompt = f"Create 5 multiple-choice questions (MCQs) with 4 options (A, B, C, D) from this material. Provide the correct answer and a brief explanation at the end:\n\n{final_content}"
 
                 response = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                model="gemini-3.5-flash-lite",
+
                     contents=prompt,
                 )
 
